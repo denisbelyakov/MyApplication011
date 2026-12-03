@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">MyApp011 Image to App</string>
+    <string name="select_image">Vybrat obrázek</string>
+    <string name="selected_image_desc">Vybraný obrázek</string>
+    <string name="tools_header">Úpravy a akce (AI rozšíření)</string>
+    <string name="rotate_90">Otočit 90°</string>
+    <string name="grayscale_filter">Černobílý filtr</string>
+    <string name="share_image">Sdílet</string>
+    <string name="clear_image">Vymazat</string>
+</resources>
